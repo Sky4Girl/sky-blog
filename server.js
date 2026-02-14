@@ -1,12 +1,12 @@
 const express = require('express');
-const postRoutes = require('./server/routes/post.routes');
+const postRoutes = require('./src/routes/post.routes');
 require('dotenv').config;
 
 const app = express();
 
 app.use(express.json());
 
-const connectDB = require('./server/config/db')
+const connectDB = require('./src/config/db')
 
 connectDB();
 
